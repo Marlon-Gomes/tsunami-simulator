@@ -13,20 +13,22 @@ under the assumption of no shear between the fluid and the channel's boundary.
 The fluid's motion is modeled by the shallow-water equations (Saint-Venant 
 equations, or SWE, for short):
 1. Conservation of mass
+
 $$
 \frac{\partial h}{\partial t} = -\mathrm{div}((H + h)\mathbf{u})
 $$
 
 2. Conservation of linear momentum
+
 $$
 \frac{\partial \mathbf{u}}{\partial t} + \mathbf{u} \cdot \nabla \mathbf{u} = -g\nabla h
 $$
 
 where,
-- H is the unperturbed fluid depth
-- h is the fluid elevation relative to the unperturbed surface level
-- g is the gravitational acceleration, assumed constant
-- **u** is the 2D velocity vector
+- $H$ is the unperturbed fluid depth
+- $h$ is the fluid elevation relative to the unperturbed surface level
+- $g$ is the gravitational acceleration, assumed constant
+- $\mathbf{u}$ is the 2D velocity vector
 
 ## Pre-requisites
 - Cmake, the build system generator.
